@@ -19,6 +19,6 @@ jobs:
     with:
       terraform_directory: './examples/'
       provider: 'aws'
+      target_branch: 'master'
       aws_region: 'ca-central-1'
     secrets: inherit
-  
